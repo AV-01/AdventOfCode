@@ -26,3 +26,9 @@ for (r1, c1), (r2, c2) in combinations(points, 2):
     if (r1 + dc, c1 - dr) in points and (r2 + dc, c2 - dr) in points:
         ans += 1
 print(ans/4)
+
+# side note: not fast at all! it's like O(n^2) lmao
+# i decided to let it run, and since the input is like n = 141,
+# i decided wtv maybe it's js small enough to pass
+# and it works if u wait 10 seconds
+# yay
