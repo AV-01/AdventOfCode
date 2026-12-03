@@ -30,5 +30,6 @@ print(ans/4)
 # side note: not fast at all! it's like O(n^2) lmao
 # i decided to let it run, and since the input is like n = 141,
 # i decided wtv maybe it's js small enough to pass
-# and it works if u wait 10 seconds
+# and it works if u wait 20-30 seconds
 # yay
+# older me pls fix
