@@ -1,5 +1,5 @@
 lines = open("input.txt").read().strip().split()
-from collections import defaultdict, deque
+from collections import defaultdict
 
 connections = defaultdict(list)
 for line in lines:
@@ -19,10 +19,11 @@ corners = [light for light in connections if len(connections[light]) == 2]
 print(corners)
 
 def distances(start):
-    dist = {start: 0}
-    queue = deque([start])
+    dist = defaultdict(int)
+    dist[start] = 0
+    queue = [start]
     while queue:
-        here = queue.popleft()
+        here = queue.pop(0)
         for there in connections[here]:
             if there not in dist:
                 dist[there] = dist[here] + 1
